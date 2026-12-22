@@ -1,0 +1,10 @@
+exp,metric,method,cfg,build_s,size_mb
+A_metric,l2,hnsw,hnsw_m16_efc64,0.110937,0.8046875
+A_metric,cosine,hnsw,hnsw_m16_efc64,0.122743,0.8046875
+A_metric,ip,hnsw,hnsw_m16_efc64,0.0724,0.8046875
+A_metric,l1,hnsw,hnsw_m16_efc64,0.116068,0.8046875
+B_params,l2,hnsw,hnsw_m8_efc64,0.057311,0.71875
+B_params,l2,hnsw,hnsw_m16_efc200,0.166561,0.8046875
+B_params,l2,hnsw,hnsw_m32_efc64,0.267946,0.9921875
+B_params,l2,hnsw,hnsw_m32_efc200,0.46507,0.9921875
+C_ivf,l2,ivfflat,ivfflat_l32,0.009173,0.6953125
